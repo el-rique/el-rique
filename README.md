@@ -86,15 +86,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [DevOps Lab](https://github.com/el-rique/devops-lab) | Laboratório de estudos e implementações práticas DevOps. | Docker, CI/CD, Kubernetes, Terraform |
-| More projects coming soon | Novos projetos e experimentos em desenvolvimento. | Full Stack & DevOps |
-
----
-
 ## 📚 Currently Learning
 
 - CI/CD and Pipeline Automation
