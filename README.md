@@ -84,18 +84,6 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=el-rique&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </p>
 
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=el-rique&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph" />
-</p>
-
-### 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=el-rique&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
-</p>
-
 ---
 
 ## 🚀 Featured Projects
